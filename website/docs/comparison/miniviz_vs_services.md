@@ -84,7 +84,7 @@ On the other hand, alert functionality should generally be considered a paid-pla
 As of 2026-11-17, Ambient is not accepting new account registrations (verified). If you are considering it now, check the official site for the latest status.
 :::
 
-If you already send data to Ambient, see [Migrate from Ambient to MiniViz](../migration/from_ambient).
+If you are looking for an Ambient alternative or already send data to Ambient, see [Migrate from Ambient to MiniViz as an Alternative](../migration/from_ambient).
 
 ### ThingSpeak
 

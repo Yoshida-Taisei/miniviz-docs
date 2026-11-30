@@ -1,14 +1,26 @@
 ---
-description: Move a device that sends data to Ambient (ambidata.io) to MiniViz, with before/after sample code for Python, ESP32, and curl.
+title: "Ambient Alternative: Migrate from Ambient to MiniViz"
+sidebar_label: Migrate from Ambient to MiniViz
+description: Use MiniViz as an alternative to Ambient (ambidata.io). Covers API differences, migration steps, and before/after sample code for Python, ESP32, and curl.
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# Migrate from Ambient to MiniViz
+# Migrate from Ambient to MiniViz as an Alternative
 
-This guide is for devices that already send data to Ambient (ambidata.io).
+This guide is for anyone looking for an alternative to Ambient ([ambidata.io](https://ambidata.io/)), or for devices that already send data to Ambient and should switch to MiniViz.
 It shows the minimum code changes needed to send the same sensor values to MiniViz.
+
+As of 2026-11-17, Ambient is not accepting new account registrations (verified). Check the official Ambient site for the latest status. For other alternatives, see [MiniViz vs Other Services](../comparison/miniviz_vs_services).
+
+## When MiniViz fits as an Ambient alternative
+
+- You send sensor values over HTTP POST from ESP32, Arduino, or Raspberry Pi and want to see them as charts
+- You want to manage multiple devices in one project, separated by `label_key`
+- You want named values such as `temperature` and `humidity` instead of `d1` to `d8`
+
+If you require 5-second intervals or bulk sending like `/dataarray`, check "What changes" and "Notes" below before deciding to migrate.
 
 ## What changes
 

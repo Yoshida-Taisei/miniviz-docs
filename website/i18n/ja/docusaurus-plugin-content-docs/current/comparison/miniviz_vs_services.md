@@ -85,7 +85,7 @@ Ambient は、MiniViz と同じくシンプルさを重視した国内向けサ�
 2026-11-17 時点で、Ambient は新規アカウントの登録を受け付けていないことを確認しています。これから利用を検討する場合は、公式サイトの案内を確認してください。
 :::
 
-すでに Ambient へデータを送っている場合は、[Ambient から MiniViz へ移行する](../migration/from_ambient) を参照してください。
+Ambient の代替を探している場合や、すでに Ambient へデータを送っている場合は、[Ambient の代替として MiniViz へ移行する](../migration/from_ambient) を参照してください。
 
 ### ThingSpeak
 
