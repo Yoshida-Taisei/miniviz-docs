@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "miniviz-docs",
+  // 静的アセットのみ（main なし）。_redirects は build/ に含めて /docs/* を内部 rewrite する。
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "404-page"
+  }
+}
