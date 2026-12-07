@@ -525,7 +525,7 @@ Databaseメニューより、データが保存されていることを確認で
 - RSSI
 
 <!-- 画像 -->
-<img src="/images/swbot_co2/swbot_2.png" alt="データベース" width="640" />
+![データベース](/images/swbot_co2/swbot_2.png)
 
 ### 可視化/グラフ化
 
@@ -534,7 +534,7 @@ Databaseメニューより、データが保存されていることを確認で
 MiniVizなら自由にレイアウトを作成できます。
 
 <!-- 画像 -->
-<img src="/images/swbot_co2/swbot_1.png" alt="可視化" width="640" />
+![可視化](/images/swbot_co2/swbot_1.png)
 
 ## よくあるエラー
 

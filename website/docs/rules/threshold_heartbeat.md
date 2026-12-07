@@ -26,13 +26,13 @@ You can notify via Slack, Webhook, or email.
 4. Choose a **Notification Type** and enter the Webhook URL or email address.
 5. Click **Test Notification** to confirm delivery, then click **Create Rule**.
 
-<img src="/images/alert_1.png" alt="Create a rule" width="640" />
+![Create a rule](/images/alert_1.png)
 
-<img src="/images/alert_2.png" alt="Slack notification settings" width="640" />
+![Slack notification settings](/images/alert_2.png)
 
 A notification is sent when data that meets the condition is received.
 
-<img src="/images/alert_3.png" alt="Notification received in Slack" width="640" />
+![Notification received in Slack](/images/alert_3.png)
 
 :::info
 Each rule notifies at most once every 5 minutes.
@@ -46,13 +46,13 @@ Each rule notifies at most once every 5 minutes.
 4. In **Treat as down after**, choose 10, 30, or 60 minutes.
 5. Set the notification target and click **Create Rule**.
 
-<img src="/images/heartbeat_1.png" alt="Create a heartbeat rule" width="640" />
+![Create a heartbeat rule](/images/heartbeat_1.png)
 
 Each rule card shows the device status as "Receiving" or "No data".
 
 When data stops, you receive a notification like this (Slack example). It includes the target `label_key` and the last time data was received.
 
-<img src="/images/heartbeat_2.png" alt="Heartbeat notification received in Slack" width="640" />
+![Heartbeat notification received in Slack](/images/heartbeat_2.png)
 
 ### Notification timing
 

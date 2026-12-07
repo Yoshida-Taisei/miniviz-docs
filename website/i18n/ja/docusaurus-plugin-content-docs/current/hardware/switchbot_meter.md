@@ -7,7 +7,7 @@ description: SwitchBot 防水温湿度計の温湿度と電池残量を Raspberr
 このページでは、SwitchBot 防水温湿度計（IP65）の温湿度と電池残量を Raspberry Pi の BLE で読み取り、MiniViz に送って可視化/グラフ化する方法を紹介します。
 CO2 も取りたい場合は [SwitchBot CO2 センサーと連携する](./switchbot_co2) を参照してください。
 
-<img src="/images/swbot_meter/swbot_meter_product.png" alt="SwitchBot 防水温湿度計" width="640" />
+![SwitchBot 防水温湿度計](/images/swbot_meter/swbot_meter_product.png)
 
 ## ここで行うこと
 

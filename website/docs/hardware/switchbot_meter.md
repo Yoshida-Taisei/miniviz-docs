@@ -7,7 +7,7 @@ description: Read temperature, humidity, and battery level from a SwitchBot Ther
 This guide shows how to read temperature, humidity, and battery level from a SwitchBot Thermo-Hygrometer (IP65) over BLE on a Raspberry Pi, send the values to MiniViz, and build charts.
 If you also want CO2, see [Integrate with SwitchBot CO2 sensor](./switchbot_co2).
 
-<img src="/images/swbot_meter/swbot_meter_product.png" alt="SwitchBot Thermo-Hygrometer" width="640" />
+![SwitchBot Thermo-Hygrometer](/images/swbot_meter/swbot_meter_product.png)
 
 ## What We'll Do
 

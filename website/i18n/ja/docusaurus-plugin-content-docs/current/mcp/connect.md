@@ -72,7 +72,7 @@ MiniViz MCPは現在Public Betaです。対応クライアントや仕様は、�
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/01-ai-connections-server-url.png" alt="MiniVizのMCP画面でServer URLをコピーする" width="640" />
+![MiniVizのMCP画面でServer URLをコピーする](../../../../../static/images/mcp/01-ai-connections-server-url.png)
 
 </div>
 
@@ -83,7 +83,7 @@ MiniViz MCPは現在Public Betaです。対応クライアントや仕様は、�
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/02-codex-mcp-add-server.png" alt="CodexのPlugins画面でMCPサーバーを追加する" width="640" />
+![CodexのPlugins画面でMCPサーバーを追加する](../../../../../static/images/mcp/02-codex-mcp-add-server.png)
 
 </div>
 
@@ -93,7 +93,7 @@ MiniViz MCPは現在Public Betaです。対応クライアントや仕様は、�
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/03-codex-mcp-server-configuration.png" alt="CodexへMiniViz MCPサーバーを登録する" width="640" />
+![CodexへMiniViz MCPサーバーを登録する](../../../../../static/images/mcp/03-codex-mcp-server-configuration.png)
 
 </div>
 
@@ -101,7 +101,7 @@ MiniViz MCPは現在Public Betaです。対応クライアントや仕様は、�
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/04-codex-mcp-authentication.png" alt="CodexでMiniViz MCPの認可を開始する" width="640" />
+![CodexでMiniViz MCPの認可を開始する](../../../../../static/images/mcp/04-codex-mcp-authentication.png)
 
 </div>
 
@@ -117,7 +117,7 @@ MiniViz MCPは現在Public Betaです。対応クライアントや仕様は、�
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/05-miniviz-project-consent.png" alt="MiniVizの同意画面で参照を許可するprojectを選ぶ" width="640" />
+![MiniVizの同意画面で参照を許可するprojectを選ぶ](../../../../../static/images/mcp/05-miniviz-project-consent.png)
 
 </div>
 
@@ -133,7 +133,7 @@ Codexで新しい会話を開き、次のように質問します。
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/07-codex-permitted-projects.png" alt="Codexで許可済みMiniViz projectを確認する" width="640" />
+![Codexで許可済みMiniViz projectを確認する](../../../../../static/images/mcp/07-codex-permitted-projects.png)
 
 </div>
 
@@ -143,7 +143,7 @@ MiniVizの**MCP**画面では、接続済みクライアントと各クライア
 
 <div className="mcp-screenshot">
 
-<img src="../../../../../static/images/mcp/06-ai-connections-connected-client.png" alt="MiniVizのMCP画面で接続済みクライアントを確認または解除する" width="640" />
+![MiniVizのMCP画面で接続済みクライアントを確認または解除する](../../../../../static/images/mcp/06-ai-connections-connected-client.png)
 
 </div>
 

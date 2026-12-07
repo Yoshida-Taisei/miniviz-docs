@@ -525,7 +525,7 @@ The main stored fields are:
 - RSSI
 
 <!-- image -->
-<img src="/images/swbot_co2/swbot_2.png" alt="Database" width="640" />
+![Database](/images/swbot_co2/swbot_2.png)
 
 ### Visualization and Graphing
 
@@ -534,7 +534,7 @@ You can freely create graphs from the collected data. If the CO2 value looks too
 MiniViz lets you build your layout freely.
 
 <!-- image -->
-<img src="/images/swbot_co2/swbot_1.png" alt="Visualization" width="640" />
+![Visualization](/images/swbot_co2/swbot_1.png)
 
 ## Common errors
 

@@ -44,6 +44,12 @@
   word-break: break-word;
 }
 
+/* 本文中の画像は幅の上限を640pxに揃える（原寸が640px未満の画像は拡大しない） */
+.markdown img {
+  max-width: min(640px, 100%);
+  height: auto;
+}
+
 .mcp-screenshot {
   margin: 1.5rem 0;
 }

@@ -73,7 +73,7 @@ The URL is the only MiniViz connection value you should need to enter in a compa
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/01-ai-connections-server-url.png" alt="Copy the Server URL from MiniViz MCP" width="640" />
+![Copy the Server URL from MiniViz MCP](../../static/images/mcp/01-ai-connections-server-url.png)
 
 </div>
 
@@ -84,7 +84,7 @@ The URL is the only MiniViz connection value you should need to enter in a compa
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/02-codex-mcp-add-server.png" alt="Add an MCP server from Codex Plugins" width="640" />
+![Add an MCP server from Codex Plugins](../../static/images/mcp/02-codex-mcp-add-server.png)
 
 </div>
 
@@ -94,7 +94,7 @@ The URL is the only MiniViz connection value you should need to enter in a compa
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/03-codex-mcp-server-configuration.png" alt="Configure the MiniViz MCP server in Codex" width="640" />
+![Configure the MiniViz MCP server in Codex](../../static/images/mcp/03-codex-mcp-server-configuration.png)
 
 </div>
 
@@ -102,7 +102,7 @@ The URL is the only MiniViz connection value you should need to enter in a compa
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/04-codex-mcp-authentication.png" alt="Start MiniViz MCP authentication from Codex" width="640" />
+![Start MiniViz MCP authentication from Codex](../../static/images/mcp/04-codex-mcp-authentication.png)
 
 </div>
 
@@ -118,7 +118,7 @@ The client can read only the projects selected here. You can reconnect later to 
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/05-miniviz-project-consent.png" alt="Choose readable projects on the MiniViz consent screen" width="640" />
+![Choose readable projects on the MiniViz consent screen](../../static/images/mcp/05-miniviz-project-consent.png)
 
 </div>
 
@@ -134,7 +134,7 @@ The client should return only the projects you selected. Once this works, try a 
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/07-codex-permitted-projects.png" alt="Confirm permitted MiniViz projects in Codex" width="640" />
+![Confirm permitted MiniViz projects in Codex](../../static/images/mcp/07-codex-permitted-projects.png)
 
 </div>
 
@@ -144,7 +144,7 @@ Return to **MCP** in MiniViz to see connected clients and their readable project
 
 <div className="mcp-screenshot">
 
-<img src="../../static/images/mcp/06-ai-connections-connected-client.png" alt="Review or disconnect a connected client in MiniViz" width="640" />
+![Review or disconnect a connected client in MiniViz](../../static/images/mcp/06-ai-connections-connected-client.png)
 
 </div>
 

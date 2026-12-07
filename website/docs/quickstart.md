@@ -40,26 +40,26 @@ AI can help you implement and support faster. See the [AI Guide on the Intro pag
 
 Enter your email address and password to create a new account, or log in with an existing account.
 
-<img src="/images/account_1.png" alt="Account Creation / Login" width="640" />
+![Account Creation / Login](/images/account_1.png)
 
 ## 2. Create Project
 
 Create a project to manage your data.
 
-<img src="/images/pj_1.png" alt="Create Project" width="640" />
+![Create Project](/images/pj_1.png)
 
-<img src="/images/pj_2.png" alt="Create Project" width="640" />
-<img src="/images/pj_3.png" alt="Create Project" width="640" />
+![Create Project](/images/pj_2.png)
+![Create Project](/images/pj_3.png)
 
 
 #### Copy Project ID and Token
 
 Copy the Project ID and Token as they will be needed in the next step.
 Click the token icon on the right
-<img src="/images/pj_4.png" alt="Copy Project ID and Token" width="640" />
+![Copy Project ID and Token](/images/pj_4.png)
 
 The token copied here will be used on the device side.
-<img src="/images/pj_5.png" alt="Copy Project ID and Token" width="640" />
+![Copy Project ID and Token](/images/pj_5.png)
 
 
 ## 3. Send Data (Device Side)
@@ -248,31 +248,31 @@ Check data from the Database menu.
 Sent data is saved in the database.
 ※If data is not displayed here, data transmission has failed. Please check the device-side logs again.※
 
-<img src="/images/db_1.png" alt="Check Data (Database)" width="640" />
+![Check Data (Database)](/images/db_1.png)
 
 
 ## 5. Create Charts
 Create charts from the Visualize menu.
 You can create charts and configure chart types and data display formats.
 
-<img src="/images/viz_1.png" alt="Create Charts" width="640" />
+![Create Charts](/images/viz_1.png)
 
 After creating a line chart
-<img src="/images/viz_2.png" alt="Create Charts" width="640" />
+![Create Charts](/images/viz_2.png)
 
 ## 6. Notification Settings
 Configure notification destinations such as Slack and Webhooks.
 Configure notifications from the Rules menu.
 
-<img src="/images/alert_1.png" alt="Notification Settings" width="640" />
+![Notification Settings](/images/alert_1.png)
 
 ### Slack Notification Settings
 Configure Slack notifications.
 Enter the Slack Webhook URL.
-<img src="/images/alert_2.png" alt="Slack Notification Settings" width="640" />
+![Slack Notification Settings](/images/alert_2.png)
 
 Notifications will be sent when the set threshold is exceeded.
-<img src="/images/alert_3.png" alt="After Slack Notification Settings" width="640" />
+![After Slack Notification Settings](/images/alert_3.png)
 
 You can also set up heartbeat monitoring to get notified when a device stops sending data. See [Monitor thresholds and device heartbeats](./rules/threshold_heartbeat).
 
