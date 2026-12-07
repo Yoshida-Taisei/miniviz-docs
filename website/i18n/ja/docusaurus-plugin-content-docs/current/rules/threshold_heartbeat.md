@@ -26,13 +26,13 @@ Rules メニューでは、次の 2 種類のルールを作成できます。
 4. **Notification Type** で通知先を選び、Webhook URL またはメールアドレスを入力します。
 5. **Test Notification** で通知が届くことを確認し、**Create Rule** で保存します。
 
-![ルールの作成](/images/alert_1.png)
+<img src="/images/alert_1.png" alt="ルールの作成" width="640" />
 
-![Slack 通知の設定](/images/alert_2.png)
+<img src="/images/alert_2.png" alt="Slack 通知の設定" width="640" />
 
 条件を満たすデータを受信すると通知されます。
 
-![Slack に届いた通知](/images/alert_3.png)
+<img src="/images/alert_3.png" alt="Slack に届いた通知" width="640" />
 
 :::info
 同じルールの通知は、5 分に 1 回までです。
@@ -46,13 +46,13 @@ Rules メニューでは、次の 2 種類のルールを作成できます。
 4. **データが途絶したとみなす時間** を 10 分・30 分・60 分から選びます。
 5. 通知先を設定し、**Create Rule** で保存します。
 
-![死活監視ルールの作成](/images/heartbeat_1.png)
+<img src="/images/heartbeat_1.png" alt="死活監視ルールの作成" width="640" />
 
 ルールカードには、デバイスの状態が「受信中」または「途絶中」と表示されます。
 
 データが途絶すると、次のように通知されます（Slack の例）。最後に受信した時刻と、対象の `label_key` が含まれます。
 
-![Slack に届いた死活監視の通知](/images/heartbeat_2.png)
+<img src="/images/heartbeat_2.png" alt="Slack に届いた死活監視の通知" width="640" />
 
 ### 通知のタイミング
 

@@ -23,7 +23,7 @@ Raspberry Pi Pico W と温湿度センサー DHT11 を使って、温度・湿�
 
 写真のように配線します。
 
-![配線写真](/images/pico/pico_1_01.png)
+<img src="/images/pico/pico_1_01.png" alt="配線写真" width="640" />
 
 ### ピン配置
 
@@ -33,7 +33,7 @@ Raspberry Pi Pico W と温湿度センサー DHT11 を使って、温度・湿�
 | `20` (`GP15`) | `DATA` | 信号 |
 | `38` | `GND` | 接地 |
 
-![ピン配色（黄 VCC、青 GND、緑 GP15）](/images/pico/pico_1_02.png)
+<img src="/images/pico/pico_1_02.png" alt="ピン配色（黄 VCC、青 GND、緑 GP15）" width="640" />
 
 ## データを取得する
 
@@ -46,9 +46,9 @@ Raspberry Pi Pico W と温湿度センサー DHT11 を使って、温度・湿�
 - コマンドパレット（`Ctrl+Shift+P`）から `MicroPico: Configure project` を実行
   Pico 用の補完機能や接続設定がフォルダ内に作成されます。
 
-![拡張機能の画面](/images/pico/pico_1_03.png)
+<img src="/images/pico/pico_1_03.png" alt="拡張機能の画面" width="640" />
 
-![画面下部の操作メニュー](/images/pico/pico_1_04.png)
+<img src="/images/pico/pico_1_04.png" alt="画面下部の操作メニュー" width="640" />
 
 ### Picoファームウェアのインストール
 
@@ -202,7 +202,7 @@ if __name__ == "__main__":
 まずはプロジェクトを作成し、プロジェクト ID とトークンを取得してください。
 詳細はクイックリファレンスを参照してください。
 
-![プロジェクト ID とトークンの取得画面](/images/pico/pico_1_06.png)
+<img src="/images/pico/pico_1_06.png" alt="プロジェクト ID とトークンの取得画面" width="629" />
 
 ### MiniVizに送信するソースコード
 
@@ -331,23 +331,23 @@ if __name__ == "__main__":
 
 実行すると、送信ログが表示されます。
 
-![送信成功時のログ](/images/pico/pico_1_07.png)
+<img src="/images/pico/pico_1_07.png" alt="送信成功時のログ" width="640" />
 
 ## MiniViz上で確認する
 
 `Database` メニューから送信したデータを確認できます。
 反映まで 30 秒ほどかかる場合があります。
 
-![Database 画面](/images/pico/pico_1_08.png)
+<img src="/images/pico/pico_1_08.png" alt="Database 画面" width="523" />
 
 ## グラフ化する
 
 `Viz` メニューからグラフを作成できます。
 今回はラインチャートを選択します。
 
-![グラフ設定画面](/images/pico/pico_1_09.png)
+<img src="/images/pico/pico_1_09.png" alt="グラフ設定画面" width="640" />
 
-![作成されたラインチャート](/images/pico/pico_1_10.png)
+<img src="/images/pico/pico_1_10.png" alt="作成されたラインチャート" width="640" />
 
 ## まとめ
 

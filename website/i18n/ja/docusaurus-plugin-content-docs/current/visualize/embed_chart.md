@@ -12,9 +12,9 @@ Visualize の line / bar グラフは、iframe を使って自分のサイトに
 4. **Copy** をクリックして埋め込みコードをコピーします。
 5. サイトの HTML にコードを貼り付けます。
 
-![グラフカードの共有アイコン](/images/embed_chart_1.png)
+<img src="/images/embed_chart_1.png" alt="グラフカードの共有アイコン" width="640" />
 
-![サイトへの埋め込みを有効にしてコードをコピー](/images/embed_chart_2.png)
+<img src="/images/embed_chart_2.png" alt="サイトへの埋め込みを有効にしてコードをコピー" width="640" />
 
 ## 注意
 

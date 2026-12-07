@@ -25,6 +25,7 @@ Choose a guide by what you want to do.
 ## Integrations
 
 - [Integrate with SwitchBot CO2 sensor](./switchbot_co2)
+- [Integrate with SwitchBot Thermo-Hygrometer](./switchbot_meter)
 
 ## Alerts and monitoring
 

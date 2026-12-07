@@ -69,7 +69,7 @@ ESP32 では `VCC` を **3.3V** に接続してください。
 
 ### 配線写真
 
-![KY-022 と ESP8266 の接続](/images/esp8266_ir/ir_sensor_connection.jpg)
+<img src="/images/esp8266_ir/ir_sensor_connection.jpg" alt="KY-022 と ESP8266 の接続" width="181" />
 
 ### センサー補足
 
@@ -206,13 +206,13 @@ void loop() {
 `label_key` を `esp32_home` などに変更しておくと、デバイスごとに見分けやすくなります。
 :::
 
-![MiniViz データ確認画面](/images/esp8266_ir/graph_output.png)
+<img src="/images/esp8266_ir/graph_output.png" alt="MiniViz データ確認画面" width="640" />
 
 ### グラフ化
 
 `Viz` 画面で折れ線グラフなどを作成し、`value` を選択して推移を確認します。
 
-![グラフ出力例](/images/esp8266_ir/miniviz_data_view.png)
+<img src="/images/esp8266_ir/miniviz_data_view.png" alt="グラフ出力例" width="640" />
 
 ## まとめ
 

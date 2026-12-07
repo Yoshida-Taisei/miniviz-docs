@@ -47,7 +47,7 @@ $ fswebcam -r 640x480 --no-banner image.jpg
 
 画像を確認
 (画質はイマイチですがとれています。)
-![image](/images/raspi/sample_1.png)
+<img src="/images/raspi/sample_1.png" alt="image" width="640" />
 
 
 # カメラの画像をMiniVizに送信
@@ -63,7 +63,7 @@ $ fswebcam -r 640x480 --no-banner image.jpg
 プロジェクト作成 -> プロジェクトIDとトークンを取得
 
 <!-- アカウント -->
-![アカウント](/images/pj_5.png)
+<img src="/images/pj_5.png" alt="アカウント" width="640" />
 
 ## 2. 画像を送信するAPIを呼び出してサンプル画像を送信
 
@@ -269,7 +269,7 @@ if __name__ == "__main__":
 送信されたデータはデータベースに保存されます。
 ※ここに表示されない場合はデータ送信が失敗しています。再度デバイス側のログなどを確認してください。※
 
-![データの確認(データベース)](/images/raspi/cam_db_3.png)
+<img src="/images/raspi/cam_db_3.png" alt="データの確認(データベース)" width="640" />
 
 
 ### 画像をVisualizeで表示
@@ -279,6 +279,6 @@ Visualizeメニューからグラフを作成します。
 
 
 
-![画像のVisualize](/images/raspi/cam_viz_2.png)
+<img src="/images/raspi/cam_viz_2.png" alt="画像のVisualize" width="640" />
 
-![画像のVisualize](/images/raspi/cam_viz_3.png)
+<img src="/images/raspi/cam_viz_3.png" alt="画像のVisualize" width="640" />

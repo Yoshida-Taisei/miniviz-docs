@@ -39,6 +39,7 @@ const sidebars: SidebarsConfig = {
           label: 'Integrations',
           items: [
             'hardware/switchbot_co2',
+            'hardware/switchbot_meter',
           ],
         },
         {

@@ -252,7 +252,7 @@ void loop()
 2. Check sent data from Database menu
 3. Verify that temperature and humidity data is displayed
 
-![DATA_BASE_ESP32](/images/esp32_1.png)
+<img src="/images/esp32_1.png" alt="DATA_BASE_ESP32" width="640" />
 
 ### Create Graphs
 

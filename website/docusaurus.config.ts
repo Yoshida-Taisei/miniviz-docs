@@ -155,7 +155,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} MiniViz. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} MiniViz. Built with Docusaurus. This site contains affiliate links, including the Amazon Associates Program.`,
     },
     prism: {
       theme: prismThemes.github,

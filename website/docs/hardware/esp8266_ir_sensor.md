@@ -59,7 +59,7 @@ Use **3.3V** for `VCC` and use a GPIO pin such as `GPIO4` for `OUT`.
 
 ### Wiring Photo
 
-![KY-022 and ESP8266 wiring](/images/esp8266_ir/ir_sensor_connection.jpg)
+<img src="/images/esp8266_ir/ir_sensor_connection.jpg" alt="KY-022 and ESP8266 wiring" width="181" />
 
 ### Sensor Notes
 
@@ -196,13 +196,13 @@ void loop() {
 Use a distinct `label_key` (for example, `esp32_home`) so data is easy to identify by device.
 :::
 
-![MiniViz data view](/images/esp8266_ir/graph_output.png)
+<img src="/images/esp8266_ir/graph_output.png" alt="MiniViz data view" width="640" />
 
 ### Create a Graph
 
 Open `Viz`, create a line chart, and select `payload.value` to visualize state transitions.
 
-![Graph output example](/images/esp8266_ir/miniviz_data_view.png)
+<img src="/images/esp8266_ir/miniviz_data_view.png" alt="Graph output example" width="640" />
 
 ## Summary
 

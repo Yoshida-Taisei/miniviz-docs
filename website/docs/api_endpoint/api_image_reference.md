@@ -75,12 +75,12 @@ curl -X POST \
 
 You can preview sent images from the database page.
 
-![View Images](/images/db_image_1.png)
+<img src="/images/db_image_1.png" alt="View Images" width="640" />
 
-![View Images](/images/db_image_2.png)
+<img src="/images/db_image_2.png" alt="View Images" width="640" />
 
 You can also display images in graphs from the graph creation page.
 
 [Create New Graph] -> [Select Graph Type] -> Select [image]
 
-![Create Image Graph](/images/viz_image_1.png)
+<img src="/images/viz_image_1.png" alt="Create Image Graph" width="640" />

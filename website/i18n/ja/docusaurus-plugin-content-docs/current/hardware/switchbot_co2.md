@@ -6,6 +6,7 @@ description: SwitchBot CO2 センサーの CO2・温湿度データを Raspberry
 
 このページでは、SwitchBot CO2 センサーのデータを Raspberry Pi で取得し、MiniViz に送って可視化/グラフ化や通知につなげる方法を紹介します。
 純正アプリだけでは足りない、自由なダッシュボード化や自動化をしたい場合に向いています。
+温湿度だけを送りたい場合は [SwitchBot 防水温湿度計と連携する](./switchbot_meter) を参照してください。
 
 ## ここで行うこと
 
@@ -212,14 +213,14 @@ if __name__ == "__main__":
 
 ### 実行例
 
-実行すると近くのデバイスが反応します。ここで `"device_id": "B0E9FE6D1180"` の値を控えておいてください。
+実行すると近くのデバイスが反応します。ここで `"device_id"` の値を控えておいてください（下の例はダミー値です）。
 
 ```bash
 python3 switchbot_co2_receive_sample.py
 ```
 
 ```json
-{"device_id": "B0E9FE6D1180", "temperature_c": 24.8, "humidity": 64, "co2": 581, "co2_valid": true, "raw_manufacturer_data": "b0e9fe6d1180e82f0898400016024500", "rest_hex": "e82f0898400016024500", "timestamp": 1789539392, "address": "B0:E9:FE:6D:11:80", "rssi": -44}
+{"device_id": "AABBCCDDEEFF", "temperature_c": 24.8, "humidity": 64, "co2": 581, "co2_valid": true, "raw_manufacturer_data": "aabbccddeeffe82f0898400016024500", "rest_hex": "e82f0898400016024500", "timestamp": 1789539392, "address": "AA:BB:CC:DD:EE:FF", "rssi": -44}
 ```
 
 ## 2. MiniVizへデータを送信する
@@ -524,7 +525,7 @@ Databaseメニューより、データが保存されていることを確認で
 - RSSI
 
 <!-- 画像 -->
-![データベース](/images/swbot_co2/swbot_2.png)
+<img src="/images/swbot_co2/swbot_2.png" alt="データベース" width="640" />
 
 ### 可視化/グラフ化
 
@@ -533,7 +534,7 @@ Databaseメニューより、データが保存されていることを確認で
 MiniVizなら自由にレイアウトを作成できます。
 
 <!-- 画像 -->
-![可視化](/images/swbot_co2/swbot_1.png)
+<img src="/images/swbot_co2/swbot_1.png" alt="可視化" width="640" />
 
 ## よくあるエラー
 

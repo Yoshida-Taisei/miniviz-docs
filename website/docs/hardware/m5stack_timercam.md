@@ -25,7 +25,7 @@ To use miniviz:
 
 Create a project as follows.
 
-![Create Project](/images/m5_cam/image_1.png)
+<img src="/images/m5_cam/image_1.png" alt="Create Project" width="640" />
 
 ## 2. Try Running Library Sample Code
 Download the official sample code below and copy the source code to src/.
@@ -44,9 +44,9 @@ monitor_speed = 115200
 ```
 
 Upload and access the local IP.
-![Serial Monitor](/images/m5_cam/serial.png)
+<img src="/images/m5_cam/serial.png" alt="Serial Monitor" width="640" />
 
-![Web Camera](/images/m5_cam/web_cam.png)
+<img src="/images/m5_cam/web_cam.png" alt="Web Camera" width="627" />
 
 
 # Use MiniViz to View on Smartphone
@@ -57,7 +57,7 @@ Get the Project ID and Token.
 Create Project -> Get Project ID and Token
 
 <!-- Account -->
-![Account](/images/pj_5.png)
+<img src="/images/pj_5.png" alt="Account" width="640" />
 
 ## Modify Sample Code to Send to MiniViz
 
@@ -280,13 +280,13 @@ void loop() {
 ## Verify Uploaded Data
 
 Check data from miniviz database menu.
-![Database](/images/m5_cam/database.png)
+<img src="/images/m5_cam/database.png" alt="Database" width="640" />
 
 
 ## Preview
 
 Check data from miniviz preview menu.
-![Preview](/images/m5_cam/preview.png)
+<img src="/images/m5_cam/preview.png" alt="Preview" width="640" />
 
 On smartphone it looks like this
-![Preview Smartphone](/images/m5_cam/preview_smartphone.png)
+<img src="/images/m5_cam/preview_smartphone.png" alt="Preview Smartphone" width="640" />

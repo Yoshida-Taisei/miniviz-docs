@@ -12,9 +12,9 @@ You can embed a line or bar chart from MiniViz on any website that allows iframe
 4. Select **Copy** to copy the embed code.
 5. Paste the code into your website's HTML.
 
-![Share icon on a chart card](/images/embed_chart_1.png)
+<img src="/images/embed_chart_1.png" alt="Share icon on a chart card" width="640" />
 
-![Enable site embed and copy the embed code](/images/embed_chart_2.png)
+<img src="/images/embed_chart_2.png" alt="Enable site embed and copy the embed code" width="640" />
 
 ## Notes
 

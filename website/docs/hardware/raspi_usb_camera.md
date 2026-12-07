@@ -47,7 +47,7 @@ $ fswebcam -r 640x480 --no-banner image.jpg
 
 Check the image
 (The quality is not great, but it's captured.)
-![Sample Image](/images/raspi/sample_1.png)
+<img src="/images/raspi/sample_1.png" alt="Sample Image" width="640" />
 
 
 # Send Camera Images to MiniViz
@@ -63,7 +63,7 @@ Get the Project ID and Token.
 Create Project -> Get Project ID and Token
 
 <!-- Account -->
-![Account](/images/pj_5.png)
+<img src="/images/pj_5.png" alt="Account" width="640" />
 
 ## 2. Call Image Transmission API and Send Sample Image
 
@@ -269,7 +269,7 @@ Check data from the Database menu.
 Sent data is saved in the database.
 ※If data is not displayed here, data transmission has failed. Please check the device-side logs again.※
 
-![Check Data (Database)](/images/raspi/cam_db_3.png)
+<img src="/images/raspi/cam_db_3.png" alt="Check Data (Database)" width="640" />
 
 
 ### Display Images in Visualize
@@ -279,6 +279,6 @@ You can configure graph types and data display formats.
 
 
 
-![Image Visualize](/images/raspi/cam_viz_2.png)
+<img src="/images/raspi/cam_viz_2.png" alt="Image Visualize" width="640" />
 
-![Image Visualize](/images/raspi/cam_viz_3.png)
+<img src="/images/raspi/cam_viz_3.png" alt="Image Visualize" width="640" />

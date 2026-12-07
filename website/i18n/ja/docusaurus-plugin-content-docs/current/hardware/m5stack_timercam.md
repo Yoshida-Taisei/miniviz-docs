@@ -25,7 +25,7 @@ minivizを使う場合は
 
 以下のようにプロジェクトを作成します。
 
-![](/images/m5_cam/image_1.png)
+<img src="/images/m5_cam/image_1.png" alt="" width="640" />
 
 ## 2. ライブラリのサンプルコードを動かしてみる
 以下の公式のサンプルコードをダウンロードしてsrc/にソースコードをコピーしましょう。
@@ -44,9 +44,9 @@ monitor_speed = 115200
 ```
 
 アップロードして、ローカルIPにアクセスしてみましょう。
-![](/images/m5_cam/serial.png)
+<img src="/images/m5_cam/serial.png" alt="" width="640" />
 
-![](/images/m5_cam/web_cam.png)
+<img src="/images/m5_cam/web_cam.png" alt="" width="627" />
 
 
 # MiniVizを使ってスマホでも確認する
@@ -57,7 +57,7 @@ monitor_speed = 115200
 プロジェクト作成 -> プロジェクトIDとトークンを取得
 
 <!-- アカウント -->
-![アカウント](/images/pj_5.png)
+<img src="/images/pj_5.png" alt="アカウント" width="640" />
 
 ## サンプルコードを修正してMiniVizに送信する
 
@@ -280,14 +280,14 @@ void loop() {
 ## アップロードデータの確認
 
 minivizのデータベースメニューからデータを確認します。
-![](/images/m5_cam/database.png)
+<img src="/images/m5_cam/database.png" alt="" width="640" />
 
 
 ## プレビュー
 
 minivizのプレビューメニューからデータを確認します。
-![](/images/m5_cam/preview.png)
+<img src="/images/m5_cam/preview.png" alt="" width="640" />
 
 スマホだとこんな感じ
-![](/images/m5_cam/preview_smartphone.png)
+<img src="/images/m5_cam/preview_smartphone.png" alt="" width="640" />
 

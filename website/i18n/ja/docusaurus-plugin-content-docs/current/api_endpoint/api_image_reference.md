@@ -75,12 +75,12 @@ curl -X POST \
 
 データベースページから送信された画像をプレビューすることができます。
 
-![画像の確認](/images/db_image_1.png)
+<img src="/images/db_image_1.png" alt="画像の確認" width="640" />
 
-![画像の確認](/images/db_image_2.png)
+<img src="/images/db_image_2.png" alt="画像の確認" width="640" />
 
 また、グラフ作成ページから画像をグラフに表示することもできます。
 
 [新しいグラフ作成] -> [グラフの種類を選択] -> [image]を選択
 
-![画像のグラフ作成](/images/viz_image_1.png)
+<img src="/images/viz_image_1.png" alt="画像のグラフ作成" width="640" />

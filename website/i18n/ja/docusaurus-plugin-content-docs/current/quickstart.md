@@ -40,24 +40,24 @@ AI を活用するとより素早く実装やサポートが可能です。詳�
 
 メールアドレス・パスワードを入力して新規登録するか、既存のアカウントでログインします。
 
-![アカウント作成/ログイン](/images/account_1.png)
+<img src="/images/account_1.png" alt="アカウント作成/ログイン" width="640" />
 
 ## 2. プロジェクト作成
 データを管理するためのプロジェクトを作成します。
 
-![プロジェクト作成](/images/pj_1.png)
+<img src="/images/pj_1.png" alt="プロジェクト作成" width="640" />
 
-![プロジェクト作成](/images/pj_2.png)
-![プロジェクト作成](/images/pj_3.png)
+<img src="/images/pj_2.png" alt="プロジェクト作成" width="640" />
+<img src="/images/pj_3.png" alt="プロジェクト作成" width="640" />
 
 
 #### プロジェクトID・トークンのコピー
 次項で必要になるため、プロジェクトID・トークンをコピーしておきます。
 右側のトークンアイコンをクリック
-![プロジェクトID・トークンのコピー](/images/pj_4.png)
+<img src="/images/pj_4.png" alt="プロジェクトID・トークンのコピー" width="640" />
 
 ここでコピーしたトークンは、デバイス側で使用します。
-![プロジェクトID・トークンのコピー](/images/pj_5.png)
+<img src="/images/pj_5.png" alt="プロジェクトID・トークンのコピー" width="640" />
 
 
 ## 3. (デバイス側)データ送信
@@ -245,31 +245,31 @@ Databaseメニューからデータを確認します。
 送信されたデータはデータベースに保存されます。
 ※ここに表示されない場合はデータ送信が失敗しています。再度デバイス側のログなどを確認してください。※
 
-![データの確認(データベース)](/images/db_1.png)
+<img src="/images/db_1.png" alt="データの確認(データベース)" width="640" />
 
 
 ## 5. グラフ作成
 Visualizeメニューからグラフを作成します。
 グラフを作成します。グラフの種類やデータの表示形式などを設定できます。
 
-![グラフ作成](/images/viz_1.png)
+<img src="/images/viz_1.png" alt="グラフ作成" width="640" />
 
 ラインチャート作成後
-![グラフ作成](/images/viz_2.png)
+<img src="/images/viz_2.png" alt="グラフ作成" width="640" />
 
 ## 6. 通知設定
 SlackやWebhookなどの通知先を設定します。
 Rulesメニューから通知設定を行います。
 
-![通知設定](/images/alert_1.png)
+<img src="/images/alert_1.png" alt="通知設定" width="640" />
 
 ### Slack通知設定
 Slack通知設定を行います。
 SlackのWebhook URLを入力します。
-![Slack通知設定](/images/alert_2.png)
+<img src="/images/alert_2.png" alt="Slack通知設定" width="640" />
 
 設定した閾値を超えた場合に通知が行われます。
-![Slack通知設定後](/images/alert_3.png)
+<img src="/images/alert_3.png" alt="Slack通知設定後" width="640" />
 
 デバイスからデータが届かなくなったときに通知する「死活監視」も設定できます。詳しくは[閾値・デバイス死活監視を行う](./rules/threshold_heartbeat)を参照してください。
 

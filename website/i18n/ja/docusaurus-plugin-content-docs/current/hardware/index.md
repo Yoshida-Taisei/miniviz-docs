@@ -25,6 +25,7 @@ description: ESP32、Raspberry Pi、Pico W、USB カメラ、M5Stack、SwitchBot
 ## 連携ガイド
 
 - [SwitchBot CO2センサーと連携する](./switchbot_co2)
+- [SwitchBot 防水温湿度計と連携する](./switchbot_meter)
 
 ## 通知・監視
 

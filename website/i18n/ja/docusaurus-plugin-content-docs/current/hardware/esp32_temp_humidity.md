@@ -252,7 +252,7 @@ void loop()
 2. Databaseメニューから送信されたデータを確認
 3. 温度・湿度のデータが表示されていることを確認
 
-![DATA_BASE_ESP32](/images/esp32_1.png)
+<img src="/images/esp32_1.png" alt="DATA_BASE_ESP32" width="640" />
 
 ### グラフの作成
 

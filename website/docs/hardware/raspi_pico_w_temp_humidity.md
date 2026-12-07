@@ -22,7 +22,7 @@ Use a Raspberry Pi Pico W and a `DHT11` temperature/humidity sensor to read valu
 
 Wire the circuit as shown in the photo.
 
-![Wiring photo](/images/pico/pico_1_01.png)
+<img src="/images/pico/pico_1_01.png" alt="Wiring photo" width="640" />
 
 ### Pin assignment
 
@@ -32,7 +32,7 @@ Wire the circuit as shown in the photo.
 | `20` (`GP15`) | `DATA` | Signal |
 | `38` | `GND` | Ground |
 
-![Wire colors (yellow VCC, blue GND, green GP15)](/images/pico/pico_1_02.png)
+<img src="/images/pico/pico_1_02.png" alt="Wire colors (yellow VCC, blue GND, green GP15)" width="640" />
 
 ## Acquire Data
 
@@ -45,9 +45,9 @@ This guide uses the MicroPython extension for VS Code.
 - Run `MicroPico: Configure project` from the Command Palette (`Ctrl+Shift+P`)
   This creates Pico-specific completion and connection settings in the folder.
 
-![Extension screen](/images/pico/pico_1_03.png)
+<img src="/images/pico/pico_1_03.png" alt="Extension screen" width="640" />
 
-![Bottom toolbar / action menu](/images/pico/pico_1_04.png)
+<img src="/images/pico/pico_1_04.png" alt="Bottom toolbar / action menu" width="640" />
 
 ### Install Pico Firmware
 
@@ -206,7 +206,7 @@ Extend the previous code with Wi-Fi, time sync, and HTTP requests to send data t
 Create a project and obtain the project ID and token.
 See the quick start for details.
 
-![Project ID and token screen](/images/pico/pico_1_06.png)
+<img src="/images/pico/pico_1_06.png" alt="Project ID and token screen" width="629" />
 
 ### Source code to send to MiniViz
 
@@ -335,23 +335,23 @@ if __name__ == "__main__":
 
 When you run it, transmission logs appear in the console.
 
-![Log on successful send](/images/pico/pico_1_07.png)
+<img src="/images/pico/pico_1_07.png" alt="Log on successful send" width="640" />
 
 ## Verify on MiniViz
 
 Open the `Database` menu to inspect the data you sent.
 It may take about 30 seconds to show up.
 
-![Database screen](/images/pico/pico_1_08.png)
+<img src="/images/pico/pico_1_08.png" alt="Database screen" width="523" />
 
 ## Create graphs
 
 Use the `Viz` menu to build charts.
 This example uses a line chart.
 
-![Chart configuration](/images/pico/pico_1_09.png)
+<img src="/images/pico/pico_1_09.png" alt="Chart configuration" width="640" />
 
-![Created line chart](/images/pico/pico_1_10.png)
+<img src="/images/pico/pico_1_10.png" alt="Created line chart" width="640" />
 
 ## Summary
 

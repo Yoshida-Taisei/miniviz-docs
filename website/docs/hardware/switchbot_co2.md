@@ -6,6 +6,7 @@ description: Send SwitchBot CO2, temperature, and humidity data to MiniViz from 
 
 This guide shows how to capture SwitchBot CO2 data with Raspberry Pi, send it to MiniViz, and turn it into reusable charts and alerts.
 Choose this flow when you want more flexible visualization and automation than the vendor app alone can provide.
+If you only need temperature and humidity, see [Integrate with SwitchBot Thermo-Hygrometer](./switchbot_meter).
 
 ## What We'll Do
 
@@ -211,14 +212,14 @@ if __name__ == "__main__":
 
 ### Example Output
 
-When you run it, nearby devices should appear. Save the value of `"device_id": "B0E9FE6D1180"`.
+When you run it, nearby devices should appear. Save the value of `"device_id"` (the example below uses dummy values).
 
 ```bash
 python3 switchbot_co2_receive_sample.py
 ```
 
 ```json
-{"device_id": "B0E9FE6D1180", "temperature_c": 24.8, "humidity": 64, "co2": 581, "co2_valid": true, "raw_manufacturer_data": "b0e9fe6d1180e82f0898400016024500", "rest_hex": "e82f0898400016024500", "timestamp": 1789539392, "address": "B0:E9:FE:6D:11:80", "rssi": -44}
+{"device_id": "AABBCCDDEEFF", "temperature_c": 24.8, "humidity": 64, "co2": 581, "co2_valid": true, "raw_manufacturer_data": "aabbccddeeffe82f0898400016024500", "rest_hex": "e82f0898400016024500", "timestamp": 1789539392, "address": "AA:BB:CC:DD:EE:FF", "rssi": -44}
 ```
 
 ## 2. Send Data to MiniViz
@@ -524,7 +525,7 @@ The main stored fields are:
 - RSSI
 
 <!-- image -->
-![Database](/images/swbot_co2/swbot_2.png)
+<img src="/images/swbot_co2/swbot_2.png" alt="Database" width="640" />
 
 ### Visualization and Graphing
 
@@ -533,7 +534,7 @@ You can freely create graphs from the collected data. If the CO2 value looks too
 MiniViz lets you build your layout freely.
 
 <!-- image -->
-![Visualization](/images/swbot_co2/swbot_1.png)
+<img src="/images/swbot_co2/swbot_1.png" alt="Visualization" width="640" />
 
 ## Common errors
 
